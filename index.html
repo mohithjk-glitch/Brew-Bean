@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Primary Meta Tags -->
+  <title>Brew & Bean | Specialty Coffee & Café in Chennai</title>
+  <meta name="title" content="Brew & Bean | Specialty Coffee & Café in Chennai">
+  <meta name="description" content="Brew & Bean is a specialty café in Chennai serving carefully brewed coffee, fresh bakes, brunch, and good moments. Located at 24, Lake View Road.">
+  <meta name="keywords" content="Brew and Bean, Chennai cafe, specialty coffee Chennai, best coffee in Chennai, Lake View Road cafe, brunch Chennai, artisanal bakery">
+  <meta name="author" content="Brew & Bean Café">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brewandbean.in/">
+  <meta property="og:title" content="Brew & Bean | Specialty Coffee & Café in Chennai">
+  <meta property="og:description" content="Thoughtfully sourced coffee, fresh bakes, and comforting plates — served in a space made for lingering.">
+  <meta property="og:image" content="assets/images/hero_ambience.jpg">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Brew & Bean | Specialty Coffee & Café in Chennai">
+  <meta property="twitter:description" content="Slow Mornings. Bold Coffee. Good Company. Lake View Road, Chennai.">
+  <meta property="twitter:image" content="assets/images/hero_ambience.jpg">
+
+  <!-- Favicon / Theme -->
+  <meta name="theme-color" content="#2B1D17">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Schema.org JSON-LD Structured Data for Local Restaurant/Café -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Brew & Bean",
+    "image": "assets/images/hero_ambience.jpg",
+    "description": "A modern specialty café that combines premium coffee, freshly baked pastries, brunch, and a warm relaxed atmosphere.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "24, Lake View Road",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600034",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 13.0604,
+      "longitude": 80.2496
+    },
+    "url": "https://brewandbean.in",
+    "telephone": "+919876543210",
+    "email": "hello@brewandbean.in",
+    "servesCuisine": ["Specialty Coffee", "Artisanal Bakery", "Brunch", "Breakfast"],
+    "priceRange": "₹₹",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "23:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "520"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==================== HEADER & STICKY NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Brew and Bean Home">
+        <span class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+            <line x1="6" y1="1" x2="6" y2="4"></line>
+            <line x1="10" y1="1" x2="10" y2="4"></line>
+            <line x1="14" y1="1" x2="14" y2="4"></line>
+          </svg>
+        </span>
+        Brew &amp; Bean
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#philosophy" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#location" class="nav-link">Visit Us</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Order Bag Toggle Button -->
+        <button class="cart-toggle-btn" id="cart-toggle-btn" aria-label="View Order Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count-badge" id="cart-count-badge">0</span>
+        </button>
+
+        <!-- Primary CTA -->
+        <a href="#reservation" class="btn btn-primary btn-sm nav-cta-btn">Book a Table</a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Backdrop & Menu -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-links">
+      <a href="#hero" class="mobile-drawer-link">Home</a>
+      <a href="#philosophy" class="mobile-drawer-link">Our Story</a>
+      <a href="#menu" class="mobile-drawer-link">Menu</a>
+      <a href="#experience" class="mobile-drawer-link">The Experience</a>
+      <a href="#bestsellers" class="mobile-drawer-link">Most Loved</a>
+      <a href="#gallery" class="mobile-drawer-link">Gallery</a>
+      <a href="#reviews" class="mobile-drawer-link">Reviews</a>
+      <a href="#location" class="mobile-drawer-link">Visit Us</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <a href="#reservation" class="btn btn-primary btn-lg" id="mobile-drawer-book-btn">Book a Table</a>
+      <p style="font-size: 0.85rem; color: var(--color-warm-beige); text-align: center;">
+        📍 24, Lake View Road, Chennai • 8 AM – 10 PM
+      </p>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-content">
+        <div class="hero-badge-pill">
+          Specialty Coffee • Brunch • Bakes
+        </div>
+        <h1 class="heading-hero hero-title">
+          Coffee Worth<br><span>Slowing Down For.</span>
+        </h1>
+        <p class="hero-description">
+          Thoughtfully sourced coffee, fresh bakes, and comforting plates — served in a space made for lingering.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#menu" class="btn btn-primary btn-lg">Explore Our Menu</a>
+          <a href="#reservation" class="btn btn-outline-light btn-lg">Book a Table</a>
+        </div>
+
+        <!-- Trust Badges Bar -->
+        <div class="hero-features-bar">
+          <div class="hero-feature-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Lake View Road, Chennai</span>
+          </div>
+          <div class="hero-feature-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span>4.9 Rating (520+ Reviews)</span>
+          </div>
+          <div class="hero-feature-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6v6l4 2"></path>
+            </svg>
+            <span>Open Today: 8 AM – 10 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <a href="#philosophy" class="scroll-indicator" aria-label="Scroll to philosophy section">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+
+    <!-- 2. INTRO / BRAND STATEMENT & PHILOSOPHY -->
+    <section class="section section-beige" id="philosophy">
+      <div class="container container-narrow">
+        <div class="philosophy-card reveal-on-scroll">
+          <div class="eyebrow eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            OUR PHILOSOPHY
+          </div>
+          <div class="divider-ornament">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C8 2 4 6 4 11c0 6 8 11 8 11s8-5 8-11c0-5-4-9-8-9zm0 15c-3 0-5.5-2.5-5.5-5.5 0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5c0 3-2.5 5.5-5.5 5.5z"/>
+            </svg>
+          </div>
+          <h2 class="philosophy-quote">
+            “Good coffee is only the beginning.”
+          </h2>
+          <p class="philosophy-text">
+            At Brew &amp; Bean, we believe the best moments are rarely rushed. We source thoughtfully, brew carefully, bake fresh every morning, and create a space where you can stay for one more cup.
+          </p>
+
+          <!-- 3 Philosophy Pillars -->
+          <div class="philosophy-pillars-grid">
+            <div class="pillar-item">
+              <div class="pillar-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a10 10 0 0 0-10 10c0 5.5 4.5 10 10 10s10-4.5 10-10a10 10 0 0 0-10-10z"></path>
+                  <path d="M12 6a6 6 0 0 0-6 6c0 3.3 2.7 6 6 6s6-2.7 6-6a6 6 0 0 0-6-6z"></path>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Direct-Trade Beans</h3>
+              <p class="pillar-desc">Single-estate Arabica harvested in Chikmagalur &amp; Yercaud, roasted in small weekly batches.</p>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Artisan Bakery</h3>
+              <p class="pillar-desc">Slow-fermented 24-hr sourdoughs and laminated French butter pastries baked fresh daily at 6:30 AM.</p>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Made for Lingering</h3>
+              <p class="pillar-desc">A light-filled haven with cozy nooks, fast fiber Wi-Fi, relaxed acoustics, and warm hospitality.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 3. FEATURED MENU SECTION -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="eyebrow eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            OUR SELECTION
+          </div>
+          <h2 class="heading-section">Made Fresh. Served Warm.</h2>
+          <p class="lead-text">
+            From calibrated double espressos to flaky morning pastries and wholesome sourdough brunches.
+          </p>
+        </div>
+
+        <!-- Menu Filter Tabs -->
+        <div class="menu-tabs reveal-on-scroll" id="menu-tabs">
+          <button class="menu-tab-btn active" data-category="all">All Items</button>
+          <button class="menu-tab-btn" data-category="coffee">Coffee</button>
+          <button class="menu-tab-btn" data-category="breakfast">Breakfast</button>
+          <button class="menu-tab-btn" data-category="brunch">Brunch</button>
+          <button class="menu-tab-btn" data-category="bakes">Bakes</button>
+          <button class="menu-tab-btn" data-category="cold_brews">Cold Brews</button>
+        </div>
+
+        <!-- Dynamic Menu Cards Grid -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- Rendered via JavaScript from CAFE_DATA -->
+        </div>
+
+        <!-- Full Menu Action -->
+        <div style="text-align: center;" class="reveal-on-scroll">
+          <button class="btn btn-secondary btn-lg" id="view-full-menu-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="8" y1="6" x2="21" y2="6"></line>
+              <line x1="8" y1="12" x2="21" y2="12"></line>
+              <line x1="8" y1="18" x2="21" y2="18"></line>
+              <line x1="3" y1="6" x2="3.01" y2="6"></line>
+              <line x1="3" y1="12" x2="3.01" y2="12"></line>
+              <line x1="3" y1="18" x2="3.01" y2="18"></line>
+            </svg>
+            View Full Menu &amp; Drink List
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 4. SIGNATURE EXPERIENCE SECTION -->
+    <section class="section section-beige" id="experience">
+      <div class="container">
+        <div class="experience-split">
+          <!-- Left Column: Barista Photo Frame -->
+          <div class="experience-img-col reveal-on-scroll">
+            <div class="experience-img-frame">
+              <img src="assets/images/barista_craft.jpg" alt="Barista pouring delicate latte art at Brew and Bean Café" loading="lazy">
+            </div>
+            <div class="experience-floating-badge">
+              <div class="floating-badge-title">9 Bar Precision</div>
+              <div class="floating-badge-sub">Dialed in every single morning with calibrated water profile and micro-sieved burr grinders.</div>
+            </div>
+          </div>
+
+          <!-- Right Column: Editorial Details -->
+          <div class="experience-content-col reveal-on-scroll">
+            <div class="eyebrow eyebrow-pill">
+              <span class="eyebrow-dot"></span>
+              THE BREW &amp; BEAN EXPERIENCE
+            </div>
+            <h2 class="heading-section">From bean to cup, every detail matters.</h2>
+            <p class="lead-text">
+              We approach coffee as a craft and café life as a culture. Every single origin batch is ethically sourced from certified shade-grown estates in South India, profiled on small-batch roasters, and poured by baristas who genuinely care about the cup in your hands.
+            </p>
+
+            <!-- 3 Numbered Feature Points -->
+            <div class="experience-points-list">
+              <div class="experience-point-item">
+                <div class="point-number">01</div>
+                <div class="point-details">
+                  <h4>Single-Origin Beans</h4>
+                  <p>100% shade-grown Arabica from the misty hills of Chikmagalur &amp; Yercaud, roasted to preserve delicate notes of caramel, dried fig, and dark chocolate.</p>
+                </div>
+              </div>
+
+              <div class="experience-point-item">
+                <div class="point-number">02</div>
+                <div class="point-details">
+                  <h4>Freshly Baked Daily</h4>
+                  <p>Our laminating butter doughs and sourdough loaves are proofed overnight and baked fresh before opening, ensuring uncompromising texture and aroma.</p>
+                </div>
+              </div>
+
+              <div class="experience-point-item">
+                <div class="point-number">03</div>
+                <div class="point-details">
+                  <h4>Made With Intention</h4>
+                  <p>From custom acoustic playlists and ambient warm lighting to ergonomic seating and zero-rush hospitality, every square inch is designed for comfort.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Barista's Note -->
+            <div class="barista-note-card">
+              “We don't serve fast coffee — we serve coffee worth pausing your day for.” — Head Barista &amp; Roaster
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 5. OUR STORY SECTION -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="story-wrapper">
+          <div class="story-content reveal-on-scroll">
+            <div class="eyebrow eyebrow-pill">
+              <span class="eyebrow-dot"></span>
+              OUR JOURNEY
+            </div>
+            <h2 class="heading-section">A little café with a lot of heart.</h2>
+            <div class="story-paragraphs">
+              <p>
+                Brew &amp; Bean started with a simple idea — create a place where great coffee and everyday moments could meet.
+              </p>
+              <p>
+                What began as a love for carefully brewed coffee grew into a neighborhood café built around conversation, creativity, and community on Chennai’s serene Lake View Road.
+              </p>
+              <p>
+                From the first espresso of the morning to the last table of the evening, everything we do is designed to make you want to stay a little longer.
+              </p>
+            </div>
+            <div>
+              <button class="btn btn-secondary btn-lg" id="discover-story-btn">
+                Discover Our Story &amp; Origins
+              </button>
+            </div>
+          </div>
+
+          <div class="story-img-container reveal-on-scroll">
+            <div class="story-img-frame">
+              <img src="assets/images/our_story.jpg" alt="Cozy reading nook and community area at Brew and Bean Café" loading="lazy">
+            </div>
+            <div class="story-badge-quote">
+              “Slow Mornings. Bold Coffee. Good Company.”
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 6. BESTSELLERS (MOST LOVED) SECTION -->
+    <section class="section section-dark" id="bestsellers">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="eyebrow eyebrow-dark">
+            <span class="eyebrow-dot"></span>
+            SIGNATURE CREATIONS
+          </div>
+          <h2 class="heading-section">Most Loved</h2>
+          <p class="lead-text lead-text-light">
+            Our most requested drinks and plates, perfected through hundreds of daily tastings.
+          </p>
+        </div>
+
+        <div class="bestsellers-grid" id="bestsellers-grid">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 7. GALLERY SECTION -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="eyebrow eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            ATMOSPHERE &amp; MOMENTS
+          </div>
+          <h2 class="heading-section">Life at Brew &amp; Bean</h2>
+          <p class="lead-text">
+            A visual glimpse into our sunlit corners, coffee rituals, and fresh morning bakes.
+          </p>
+        </div>
+
+        <!-- Asymmetric Editorial Grid -->
+        <div class="gallery-editorial-grid" id="gallery-grid">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 8. CUSTOMER REVIEWS SECTION -->
+    <section class="section section-beige" id="reviews">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="eyebrow eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            COMMUNITY LOVE
+          </div>
+          <h2 class="heading-section">Good words from good people.</h2>
+          <p class="lead-text">
+            Rated <strong>4.9 ★</strong> by over 500+ coffee enthusiasts, remote creators, and neighborhood regulars in Chennai.
+          </p>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 9. INSTAGRAM / SOCIAL SECTION -->
+    <section class="section" id="social">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="eyebrow eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            JOIN OUR COMMUNITY
+          </div>
+          <h2 class="heading-section">Follow Along</h2>
+          <p class="lead-text">
+            Tag <strong style="color: var(--color-caramel);">@brewandbean</strong> to be featured on our community feed.
+          </p>
+        </div>
+
+        <!-- 6 Square Photos Grid -->
+        <div class="insta-grid" id="insta-grid">
+          <!-- Populated from data.js -->
+        </div>
+
+        <div style="text-align: center;" class="reveal-on-scroll">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            Follow Us @brewandbean
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 10. LOCATION / VISIT US (DARK ESPRESSO SECTION) -->
+    <section class="section section-deep" id="location">
+      <div class="container">
+        <div class="location-wrapper">
+          <!-- Left Column: Details -->
+          <div class="location-info-col reveal-on-scroll">
+            <div class="location-status-badge status-open" id="store-status-badge">
+              <span class="status-dot"></span>
+              Open Now • Closes 10:00 PM
+            </div>
+            
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-dot"></span>
+              COME FIND US
+            </div>
+            <h2 class="heading-section">Come Find Your New Favorite Corner.</h2>
+            <p class="lead-text lead-text-light">
+              Tucked quietly along Lake View Road with serene outdoor views, gentle morning light, and the unmistakable aroma of fresh espresso.
+            </p>
+
+            <div class="location-details-list">
+              <div class="location-detail-item">
+                <div class="location-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="location-text">
+                  <h4>Address</h4>
+                  <p>Brew &amp; Bean<br>24, Lake View Road, Chennai, Tamil Nadu 600034<br><small style="color: var(--color-warm-beige);">Landmark: 5 mins from Nungambakkam High Road</small></p>
+                </div>
+              </div>
+
+              <div class="location-detail-item">
+                <div class="location-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div class="location-text">
+                  <h4>Opening Hours</h4>
+                  <p>
+                    <strong>Monday – Friday:</strong> 8:00 AM – 10:00 PM<br>
+                    <strong>Saturday – Sunday:</strong> 8:00 AM – 11:30 PM
+                  </p>
+                </div>
+              </div>
+
+              <div class="location-detail-item">
+                <div class="location-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="location-text">
+                  <h4>Contact</h4>
+                  <p>
+                    <strong>Phone:</strong> +91 98765 43210<br>
+                    <strong>Email:</strong> hello@brewandbean.in
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Amenities Chips -->
+            <div class="amenities-row">
+              <span class="amenity-chip">⚡ High-Speed Fiber Wi-Fi</span>
+              <span class="amenity-chip">🐾 Pet Friendly Patio</span>
+              <span class="amenity-chip">🔌 Dedicated Power Sockets</span>
+              <span class="amenity-chip">🚗 Valet Parking</span>
+              <span class="amenity-chip">🌱 Vegan Options</span>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                Get Directions
+              </a>
+              <button class="btn btn-outline-light" id="location-whatsapp-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+                </svg>
+                WhatsApp Us
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Map Card -->
+          <div class="map-card reveal-on-scroll">
+            <svg class="map-svg-canvas" viewBox="0 0 600 460" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(220, 203, 184, 0.05)" stroke-width="1"/>
+                </pattern>
+                <linearGradient id="lakeGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#1a3345"/>
+                  <stop offset="100%" stop-color="#0e1f2b"/>
+                </linearGradient>
+              </defs>
+              <!-- Map Background Grid -->
+              <rect width="600" height="460" fill="#18110D"/>
+              <rect width="600" height="460" fill="url(#grid)"/>
+
+              <!-- Lake Water Body -->
+              <path d="M -20,180 Q 80,140 180,190 T 360,160 Q 450,130 620,180 L 620,0 L -20,0 Z" fill="url(#lakeGrad)" opacity="0.85"/>
+              <text x="140" y="80" fill="rgba(220, 203, 184, 0.3)" font-family="sans-serif" font-size="14" letter-spacing="4" font-weight="600">LAKE VIEW PROMENADE</text>
+
+              <!-- Roads Network -->
+              <!-- Main Lake View Road -->
+              <path d="M -20,220 Q 150,210 300,230 T 620,210" fill="none" stroke="#3A2922" stroke-width="24"/>
+              <path d="M -20,220 Q 150,210 300,230 T 620,210" fill="none" stroke="#B87945" stroke-width="2" stroke-dasharray="8,8"/>
+              
+              <!-- Cross Avenues -->
+              <path d="M 120,480 L 140,215" fill="none" stroke="#2B1D17" stroke-width="14"/>
+              <path d="M 300,480 L 300,230" fill="none" stroke="#2B1D17" stroke-width="16"/>
+              <path d="M 460,480 L 440,215" fill="none" stroke="#2B1D17" stroke-width="14"/>
+              
+              <!-- Neighborhood Buildings -->
+              <rect x="50" y="260" width="60" height="80" rx="4" fill="#241712" stroke="rgba(220, 203, 184, 0.1)"/>
+              <rect x="160" y="260" width="110" height="70" rx="4" fill="#241712" stroke="rgba(220, 203, 184, 0.1)"/>
+              <rect x="330" y="260" width="90" height="90" rx="4" fill="#241712" stroke="rgba(220, 203, 184, 0.1)"/>
+              <rect x="460" y="260" width="100" height="75" rx="4" fill="#241712" stroke="rgba(220, 203, 184, 0.1)"/>
+
+              <!-- Street Label -->
+              <text x="300" y="215" fill="#DCCBB8" font-family="sans-serif" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="2">LAKE VIEW ROAD</text>
+            </svg>
+
+            <!-- Floating Animated Pin -->
+            <div class="map-pin-pulse">
+              <div class="map-pin-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                </svg>
+              </div>
+              <div class="map-pin-tooltip">☕ Brew &amp; Bean Café (No. 24)</div>
+            </div>
+
+            <!-- Map Card Footer Info -->
+            <div class="map-card-footer">
+              <div>
+                <strong style="color: var(--color-white); font-size: 0.9rem; display: block;">Brew &amp; Bean — Lake View Road</strong>
+                <span style="color: var(--color-warm-beige); font-size: 0.8rem;">Chennai, Tamil Nadu 600034</span>
+              </div>
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Open in Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 11. BOOK A TABLE (RESERVATION SECTION) -->
+    <section class="section section-beige" id="reservation">
+      <div class="container container-narrow">
+        <div class="reservation-card reveal-on-scroll">
+          <div class="section-header" style="margin-bottom: 2.5rem;">
+            <div class="eyebrow eyebrow-pill">
+              <span class="eyebrow-dot"></span>
+              TABLE RESERVATION
+            </div>
+            <h2 class="heading-section">Save a Seat for Yourself.</h2>
+            <p class="lead-text">
+              Join us for slow morning brews, artisanal brunch, or evening conversations. We’ll have your table prepped and ready.
+            </p>
+          </div>
+
+          <form id="reservation-form" novalidate>
+            <div class="reservation-form-grid">
+              <!-- Name -->
+              <div class="form-group">
+                <label for="res-name" class="form-label">Full Name *</label>
+                <input type="text" id="res-name" class="form-input" placeholder="e.g. Ananya Raman" required>
+              </div>
+
+              <!-- Phone Number -->
+              <div class="form-group">
+                <label for="res-phone" class="form-label">Phone Number (+91) *</label>
+                <input type="tel" id="res-phone" class="form-input" placeholder="e.g. 98765 43210" required pattern="[0-9]{10}">
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="res-email" class="form-label">Email Address *</label>
+                <input type="email" id="res-email" class="form-input" placeholder="e.g. ananya@example.com" required>
+              </div>
+
+              <!-- Date -->
+              <div class="form-group">
+                <label for="res-date" class="form-label">Reservation Date *</label>
+                <input type="date" id="res-date" class="form-input" required>
+              </div>
+
+              <!-- Time Slot -->
+              <div class="form-group">
+                <label for="res-time" class="form-label">Preferred Time Slot *</label>
+                <select id="res-time" class="form-select" required>
+                  <option value="" disabled selected>Select a time slot...</option>
+                  <optgroup label="Morning Coffee &amp; Breakfast (8:00 AM – 12:00 PM)">
+                    <option value="08:30 AM">08:30 AM (Morning Quiet)</option>
+                    <option value="09:30 AM">09:30 AM (Breakfast Rush)</option>
+                    <option value="10:30 AM">10:30 AM (Sunlit Brunch)</option>
+                    <option value="11:30 AM">11:30 AM (Early Lunch)</option>
+                  </optgroup>
+                  <optgroup label="Afternoon &amp; Work Session (12:00 PM – 5:00 PM)">
+                    <option value="01:00 PM">01:00 PM (Brunch &amp; Sourdough)</option>
+                    <option value="02:30 PM">02:30 PM (Remote Work Session)</option>
+                    <option value="04:00 PM">04:00 PM (Afternoon Cold Brews)</option>
+                  </optgroup>
+                  <optgroup label="Evening &amp; Dinner (5:00 PM – 10:00 PM)">
+                    <option value="05:30 PM">05:30 PM (Sunset Golden Hour)</option>
+                    <option value="07:00 PM">07:00 PM (Dinner &amp; Bakes)</option>
+                    <option value="08:30 PM">08:30 PM (Late Coffee &amp; Dessert)</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <!-- Number of Guests -->
+              <div class="form-group">
+                <label for="res-guests" class="form-label">Number of Guests *</label>
+                <select id="res-guests" class="form-select" required>
+                  <option value="1">1 Person (Solo Work / Quiet Table)</option>
+                  <option value="2" selected>2 People (Cozy Table)</option>
+                  <option value="3">3 People</option>
+                  <option value="4">4 People (Booth Seat)</option>
+                  <option value="5">5 People</option>
+                  <option value="6+">6+ People (Community Table)</option>
+                </select>
+              </div>
+
+              <!-- Seating Preference -->
+              <div class="form-group form-group-full">
+                <label for="res-seating" class="form-label">Seating Preference</label>
+                <select id="res-seating" class="form-select">
+                  <option value="Indoor Main Lounge">Indoor Main Lounge (Air Conditioned &amp; Ambient Music)</option>
+                  <option value="Sunlit Window Nook">Sunlit Window Nook (Lake View Promenade View)</option>
+                  <option value="Outdoor Garden Patio">Outdoor Garden Patio (Pet Friendly &amp; Greenery)</option>
+                  <option value="Work & Study Bar">Work &amp; Study Bar (Power Sockets &amp; Ergonomic Chairs)</option>
+                </select>
+              </div>
+
+              <!-- Special Request -->
+              <div class="form-group form-group-full">
+                <label for="res-notes" class="form-label">Special Requests or Dietary Notes (Optional)</label>
+                <textarea id="res-notes" class="form-textarea" placeholder="Celebrating a birthday, dietary preferences (oat milk, gluten-conscious), high chair needed, etc."></textarea>
+              </div>
+            </div>
+
+            <div style="text-align: center;">
+              <button type="submit" class="btn btn-primary btn-lg" id="reservation-submit-btn" style="min-width: 260px;">
+                Request a Reservation
+              </button>
+              <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: 0.85rem;">
+                🔒 No advance payment needed. Instant confirmation sent via SMS &amp; WhatsApp.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand-logo" style="color: var(--color-white);">
+            <span class="brand-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              </svg>
+            </span>
+            Brew &amp; Bean
+          </a>
+          <p>
+            “Slow Mornings. Bold Coffee. Good Company.”<br>
+            A neighborhood specialty café in Chennai dedicated to single-origin roasts, laminated pastries, and good moments.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Spotify Café Playlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.58 14.42c-.18.3-.57.39-.87.21-2.39-1.46-5.4-1.79-8.94-.98-.34.08-.68-.14-.76-.48-.08-.34.14-.68.48-.76 3.88-.89 7.21-.51 9.88 1.13.3.19.4.58.21.88zm1.22-2.73c-.23.37-.71.49-1.08.26-2.74-1.68-6.91-2.17-10.15-1.18-.42.13-.86-.11-.99-.53-.13-.42.11-.86.53-.99 3.71-1.13 8.32-.58 11.43 1.34.37.23.49.72.26 1.1zm.11-2.84C14.62 9.07 9.21 8.89 6.08 9.84c-.5.15-1.04-.13-1.19-.63-.15-.5.13-1.04.63-1.19 3.65-1.11 9.61-.9 13.41 1.36.45.27.6.86.33 1.31-.27.45-.86.6-1.35.33z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="#hero" class="footer-link">Home</a></li>
+            <li><a href="#philosophy" class="footer-link">Our Story</a></li>
+            <li><a href="#menu" class="footer-link">Menu &amp; Drinks</a></li>
+            <li><a href="#experience" class="footer-link">The Experience</a></li>
+            <li><a href="#gallery" class="footer-link">Gallery</a></li>
+            <li><a href="#reviews" class="footer-link">Customer Reviews</a></li>
+            <li><a href="#reservation" class="footer-link">Book a Table</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours & Contact -->
+        <div>
+          <h4 class="footer-heading">Visit Us</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link"><strong>24, Lake View Road</strong></li>
+            <li class="footer-link">Chennai, TN 600034</li>
+            <li class="footer-link" style="margin-top: 0.5rem;"><strong>Mon – Fri:</strong> 8:00 AM – 10:00 PM</li>
+            <li class="footer-link"><strong>Sat – Sun:</strong> 8:00 AM – 11:30 PM</li>
+            <li class="footer-link" style="margin-top: 0.5rem;">📞 +91 98765 43210</li>
+            <li class="footer-link">✉️ hello@brewandbean.in</li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Signup -->
+        <div>
+          <h4 class="footer-heading">The Morning Brew</h4>
+          <p style="font-size: 0.88rem; color: var(--color-text-light-muted); line-height: 1.55;">
+            Subscribe for seasonal single-origin releases, secret bakery drops, and café events.
+          </p>
+          <form id="newsletter-form" class="footer-newsletter-form">
+            <input type="email" class="footer-newsletter-input" id="newsletter-email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+          <span style="font-size: 0.75rem; color: var(--color-warm-beige); margin-top: 0.4rem; display: block;">No spam, unsubscribe anytime.</span>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          &copy; 2026 Brew &amp; Bean. All rights reserved. Made with love &amp; espresso in Chennai.
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#" class="footer-link" style="font-size: 0.82rem;">Privacy Policy</a>
+          <a href="#" class="footer-link" style="font-size: 0.82rem;">Terms of Service</a>
+          <a href="#hero" class="footer-link" style="font-size: 0.82rem;">Back to Top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==================== MODALS & OVERLAYS ==================== -->
+
+  <!-- 1. FULL MENU MODAL -->
+  <div class="modal-overlay" id="full-menu-modal">
+    <div class="modal-box" style="padding: 2.5rem;">
+      <button class="modal-close-btn" id="close-menu-modal-btn" aria-label="Close menu">&times;</button>
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <div class="eyebrow eyebrow-pill">
+          <span class="eyebrow-dot"></span>
+          COMPLETE CATALOG
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: 2rem; color: var(--color-espresso);">
+          The Full Brew &amp; Bean Menu
+        </h3>
+        <p style="font-size: 0.9rem; color: var(--color-text-muted);">
+          Prices inclusive of all taxes. Oat &amp; Almond milk substitutes available for +₹40.
+        </p>
+      </div>
+
+      <div id="full-menu-content-container">
+        <!-- Rendered from data.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. OUR STORY MODAL -->
+  <div class="modal-overlay" id="story-modal">
+    <div class="modal-box" style="padding: 2.5rem;">
+      <button class="modal-close-btn" id="close-story-modal-btn" aria-label="Close story dialog">&times;</button>
+      <div class="eyebrow eyebrow-pill">
+        <span class="eyebrow-dot"></span>
+        OUR STORY &amp; ETHOS
+      </div>
+      <h3 style="font-family: var(--font-serif); font-size: 1.85rem; color: var(--color-espresso); margin-bottom: 1.25rem;">
+        From Passion to Lake View Road
+      </h3>
+      
+      <div style="display: flex; flex-direction: column; gap: 1rem; color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7;">
+        <p>
+          Brew &amp; Bean was born out of a profound appreciation for slow mornings and specialty roasting. In 2024, our founders traveled across South India's historic coffee belts in Chikmagalur, Coorg, and the Shevaroy Hills of Yercaud, partnering directly with multigenerational coffee farmers.
+        </p>
+        <p>
+          We realized Chennai lacked a space that harmonized world-class espresso science with the warmth of a neighborhood hangout. We spent 8 months perfecting our water remineralization formulas, sourcing our French butter lamination sheets, and designing our sunlit Lake View Road sanctuary.
+        </p>
+        <p>
+          Today, whether you come to finish your screenplay, catch up with an old friend, or simply enjoy 15 uninterrupted minutes with a velvety Flat White — our doors and hearts are always open.
+        </p>
+      </div>
+
+      <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-light); display: flex; align-items: center; justify-content: space-between;">
+        <div>
+          <strong style="color: var(--color-espresso); display: block;">The Brew &amp; Bean Team</strong>
+          <span style="font-size: 0.82rem; color: var(--color-caramel);">Lake View Road, Chennai</span>
+        </div>
+        <button class="btn btn-primary btn-sm" id="story-modal-book-cta">Book a Table</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. GALLERY LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-label="Image Lightbox">
+    <button class="modal-close-btn" id="close-lightbox-btn" style="position: absolute; top: 1.5rem; right: 1.5rem; background: rgba(255,255,255,0.2); color: #fff;">&times;</button>
+    <button class="lightbox-nav-btn lightbox-prev" id="lightbox-prev-btn" aria-label="Previous photo">&#10094;</button>
+    <div class="lightbox-content">
+      <img src="" alt="Enlarged gallery photo" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption">
+        <div id="lightbox-category" style="color: var(--color-gold); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em;"></div>
+        <h4 id="lightbox-title" style="font-family: var(--font-serif); font-size: 1.3rem; margin: 0.25rem 0;"></h4>
+        <p id="lightbox-desc" style="font-size: 0.9rem; opacity: 0.85;"></p>
+      </div>
+    </div>
+    <button class="lightbox-nav-btn lightbox-next" id="lightbox-next-btn" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <!-- 4. RESERVATION SUCCESS CONFIRMATION MODAL -->
+  <div class="modal-overlay" id="reservation-success-modal">
+    <div class="modal-box" style="padding: 2.5rem; text-align: center;">
+      <button class="modal-close-btn" id="close-res-success-btn">&times;</button>
+      <div style="width: 64px; height: 64px; border-radius: 50%; background: rgba(74, 222, 128, 0.15); color: #22c55e; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem;">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <div class="eyebrow eyebrow-pill">
+        <span class="eyebrow-dot"></span>
+        RESERVATION RECEIVED
+      </div>
+      <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-espresso); margin-bottom: 0.5rem;">
+        Your Table is Requested!
+      </h3>
+      <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+        Thanks! Your reservation request has been received. We’ll get back to you shortly with a WhatsApp &amp; SMS confirmation.
+      </p>
+
+      <div style="background: var(--color-cream-light); border-radius: var(--radius-md); padding: 1.25rem; text-align: left; margin-bottom: 1.75rem; border: 1px solid var(--border-medium);">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.85rem;">
+          <span style="color: var(--color-text-muted);">Booking Reference:</span>
+          <strong style="color: var(--color-caramel);" id="confirm-ref-code">BB-2026-8821</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.85rem;">
+          <span style="color: var(--color-text-muted);">Guest Name:</span>
+          <strong style="color: var(--color-espresso);" id="confirm-guest-name">Ananya Raman</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.85rem;">
+          <span style="color: var(--color-text-muted);">Date &amp; Slot:</span>
+          <strong style="color: var(--color-espresso);" id="confirm-slot">Tomorrow • 10:30 AM</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.85rem;">
+          <span style="color: var(--color-text-muted);">Seating &amp; Party:</span>
+          <strong style="color: var(--color-espresso);" id="confirm-party">2 Guests • Window Nook</strong>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
+        <button class="btn btn-primary" id="confirm-done-btn">Done</button>
+        <button class="btn btn-outline-dark" id="confirm-whatsapp-btn">
+          Open in WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. INTERACTIVE QUICK ORDER / SHOPPING BAG DRAWER -->
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag Drawer">
+    <div class="cart-drawer-header">
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+        </svg>
+        <h3>Your Order Bag</h3>
+      </div>
+      <button class="modal-close-btn" id="close-cart-drawer-btn" style="position: static;">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-drawer-body">
+      <!-- Populated via JavaScript -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>Estimated Total:</span>
+        <span id="cart-subtotal-amount">₹0</span>
+      </div>
+      <p style="font-size: 0.75rem; color: var(--color-text-muted);">
+        * Table-side ordering &amp; pickup orders prepped within 10-15 mins.
+      </p>
+      <button class="btn btn-primary btn-lg" id="cart-checkout-btn">
+        Proceed to Demo Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- 6. FLOATING WHATSAPP WIDGET WITH INTERACTIVE CONCIERGE -->
+  <div class="whatsapp-floating-widget" id="whatsapp-widget">
+    <!-- Popover Chat Window -->
+    <div class="whatsapp-popover" id="whatsapp-popover">
+      <div class="whatsapp-popover-header">
+        <div class="whatsapp-agent-info">
+          <div class="whatsapp-agent-avatar">☕</div>
+          <div>
+            <strong style="font-size: 0.95rem; display: block;">Brew &amp; Bean Concierge</strong>
+            <span style="font-size: 0.75rem; opacity: 0.85;">Online • Typically replies instantly</span>
+          </div>
+        </div>
+        <button id="close-whatsapp-popover" style="color: white; font-size: 1.2rem;">&times;</button>
+      </div>
+      <div class="whatsapp-popover-body">
+        <div class="whatsapp-msg-bubble">
+          Hi there! 👋 Welcome to <strong>Brew &amp; Bean</strong>, Lake View Road Chennai. How can we help you today?
+        </div>
+        <div class="whatsapp-quick-replies">
+          <button class="whatsapp-reply-btn" data-msg="Hi! I'd like to reserve a table for today.">🪑 Reserve a Table</button>
+          <button class="whatsapp-reply-btn" data-msg="Hello! What are today's freshly baked specials?">🥐 Today's Bakery Specials</button>
+          <button class="whatsapp-reply-btn" data-msg="Can you help me with directions to Lake View Road?">📍 Directions &amp; Parking</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button class="whatsapp-trigger-btn" id="whatsapp-trigger-btn" aria-label="Chat with us on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+      </svg>
+      <span>Chat with us</span>
+    </button>
+  </div>
+
+  <!-- 7. TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
